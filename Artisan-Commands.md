@@ -4,13 +4,14 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:enable`](#moduleenable-module)
 - [`module:make`](#modulemake-module)
 - [`module:make-migration`](#modulemake-migration-module-table)
+- [`module:migrate`](#modulemigrate-module)
 
 ---
 
 #### module:disable [MODULE]
 Disable a module. Disabling a module ensures it is not loaded during the boot process of your application.
 
-##### Parameters
+##### Arguments
 - [MODULE] - Module slug
 
 ##### Example
@@ -23,7 +24,7 @@ php artisan module:disable blog
 #### module:enable [MODULE]
 Enable a module.
 
-##### Parameters
+##### Arguments
 - [MODULE] - Module slug
 
 ##### Example
@@ -36,7 +37,7 @@ php artisan module:enable blog
 #### module:make [MODULE]
 Generate a new module. This will generate all the necessary folders and files needed to bootstrap your new module. The new module will be automatically enabled and work out of the box.
 
-##### Parameters
+##### Arguments
 - [MODULE] - Module slug
 
 ##### Example
@@ -49,11 +50,33 @@ php artisan module:make blog
 #### module:make-migration [MODULE] [TABLE]
 Create a new module migration file.
 
-##### Parameters
+##### Arguments
 - [MODULE] - Module slug
 - [TABLE] - Table to be created by migration file
 
 ##### Example
 ```
 php artisan module:make-migration blog posts
+```
+
+---
+
+#### module:migrate [MODULE]
+Migrate the migrations from the specified module or from all modules.
+
+##### Arguments
+- [MODULE] - Module slug (optional) If not provided all module migrations will be ran.
+
+##### Parameters
+- `--database` - The database connection to use.
+- `--pretend` - Dump the SQL queries that would be run.
+- `--seed` - Indicates if the seed task should be re-run.
+
+##### Example
+```
+php artisan module:migrate
+```
+
+```
+php artisan module:migrate blog --pretend
 ```
