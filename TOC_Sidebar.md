@@ -2,8 +2,8 @@
 1. [Home](https://github.com/caffeinated/modules/wiki)
 2. [Installation](https://github.com/caffeinated/modules/wiki/Installation)
 3. [Artisan Commands](https://github.com/caffeinated/modules/wiki/Artisan-Commands)
-4. [Roadmap](#roadmap)
-5. [Changelog](#changelog)
+4. [Roadmap](https://github.com/caffeinated/modules/wiki/Roadmap)
+5. [Changelog](https://github.com/caffeinated/modules/wiki/Changelog)
 
 ---
 
