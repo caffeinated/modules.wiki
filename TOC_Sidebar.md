@@ -9,3 +9,6 @@
 
 ##### Artisan Commands
 * [`module:disable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduledisable-module)
+* [`module:enable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduleenable-module)
+* [`module:make`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemake-module)
+* [`module:make-migration`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemake-migration-module-table)
