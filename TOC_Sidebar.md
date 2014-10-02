@@ -1,3 +1,4 @@
+##### Table of Contents
 1. [Home](https://github.com/caffeinated/modules/wiki)
 2. [Installation](https://github.com/caffeinated/modules/wiki/Installation)
 3. [Artisan Commands](https://github.com/caffeinated/modules/wiki/Artisan-Commands)
@@ -6,4 +7,5 @@
 
 ---
 
+##### Artisan Commands
 * [asdf](asdf)
