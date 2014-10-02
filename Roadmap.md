@@ -9,7 +9,7 @@ The following are the planned features to be developed for each version.
 - [ ] `module:make-controller` Artisan command
 - [x] `module:make-migration` Artisan command
 - [ ] `module:make-seed` Artisan command
-- [ ] `module:migrate` Artisan command
+- [x] `module:migrate` Artisan command
 - [ ] `module:migrate-refresh` Artisan command
 - [ ] `module:migrate-reset` Artisan command
 - [ ] `module:migrate-rollback` Artisan command
