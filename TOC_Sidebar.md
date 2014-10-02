@@ -1,4 +1,4 @@
-- [Installation](#asdf)
-- [Artisan Commands](#artisan-commands)
-- [Roadmap](#roadmap)
-- [Changelog](#changelog)
+1. [Installation](#asdf)
+2. [Artisan Commands](#artisan-commands)
+3. [Roadmap](#roadmap)
+4. [Changelog](#changelog)
