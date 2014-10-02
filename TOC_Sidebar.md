@@ -8,4 +8,4 @@
 ---
 
 ##### Artisan Commands
-* [asdf](asdf)
+* [`module:disable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduledisable-module)
