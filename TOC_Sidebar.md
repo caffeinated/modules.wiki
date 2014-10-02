@@ -1,4 +1,4 @@
-1. [Introduction](https://github.com/caffeinated/modules/wiki)
+1. [Home](https://github.com/caffeinated/modules/wiki)
 2. [Installation](https://github.com/caffeinated/modules/wiki/Installation)
 3. [Artisan Commands](#artisan-commands)
 4. [Roadmap](#roadmap)
