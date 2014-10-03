@@ -6,9 +6,7 @@ The following are the planned features to be developed for each version.
 - [x] `module:disable` Artisan command
 - [x] `module:enable` Artisan command
 - [x] `module:make` Artisan command
-- [ ] `module:make-controller` Artisan command
 - [x] `module:make-migration` Artisan command
-- [ ] `module:make-seed` Artisan command
 - [x] `module:migrate` Artisan command
 - [ ] `module:migrate-refresh` Artisan command
 - [ ] `module:migrate-reset` Artisan command
