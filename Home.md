@@ -34,4 +34,21 @@ laravel-project/
 		|--	module.json
 ```
 
+### module.json
 Along with the structure, every module has a `module.json` detail file. This detail file is used to outline information such as the description, version, author(s), and anything else you'd like to store pertaining to the module at hand.
+
+```
+{
+	"slug": "blog",
+	"name": "Blog",
+	"description": "Only the best blog module in the world!",
+	"version": "1.0",
+	"enabled": true
+}
+```
+
+- **slug** - The slug of the mobile. This is used for identification purposes as well as the value that will be used to namespace the module with.
+- **name** - A human friendly name of the module. *Not required.*
+- **description** - A description of the module. *Not required.*
+- **version** - The module's version. *Not required.*
+- **enabled** - Boolean value that determines if the module should be autoloaded or not at the start of your application.
