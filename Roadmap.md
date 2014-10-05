@@ -11,7 +11,7 @@ The following are the planned features to be developed for each version.
 - [ ] `module:migrate-refresh` Artisan command
 - [ ] `module:migrate-reset` Artisan command
 - [ ] `module:migrate-rollback` Artisan command
-- [ ] `module:seed` Artisan command
+- [x] `module:seed` Artisan command
 
 ### 1.1
 
