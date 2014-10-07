@@ -47,7 +47,7 @@ Along with the structure, every module has a `module.json` detail file. This det
 }
 ```
 
-- **slug** - The slug of the mobile. This is used for identification purposes as well as the value that will be used to namespace the module with.
+- **slug** - The slug of the module. This is used for identification purposes as well as the value that will be used to namespace the module with.
 - **name** - A human friendly name of the module. *Not required.*
 - **description** - A description of the module. *Not required.*
 - **version** - The module's version. *Not required.*
