@@ -5,8 +5,8 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:make`](#modulemake-module)
 - [`module:make-migration`](#modulemake-migration-module-table)
 - [`module:migrate`](#modulemigrate-module)
-- [`module:seed`](#moduleseed-module)
 - [`module:migrate-reset`](#modulemigrate-reset-module)
+- [`module:seed`](#moduleseed-module)
 
 ---
 
@@ -85,27 +85,6 @@ php artisan module:migrate blog --pretend
 
 ---
 
-#### module:seed [MODULE]
-Seed the database with records for a specific or all modules.
-
-##### Arguments
-- [MODULE] - Module slug (optional) If not provided all module seeds will be ran.
-
-##### Parameters
-- `--class` - The class name of the module's root seeder.
-- `--database` - The database connection to seed.
-
-##### Example
-```
-php artisan module:seed
-```
-
-```
-php artisan module:seed blog
-```
-
----
-
 #### module:migrate-reset [MODULE]
 Rollback all database migrations for a specific or all modules.
 
@@ -123,4 +102,25 @@ php artisan module:migrate-reset
 
 ```
 php artisan module:migrate-reset blog
+```
+
+---
+
+#### module:seed [MODULE]
+Seed the database with records for a specific or all modules.
+
+##### Arguments
+- [MODULE] - Module slug (optional) If not provided all module seeds will be ran.
+
+##### Parameters
+- `--class` - The class name of the module's root seeder.
+- `--database` - The database connection to seed.
+
+##### Example
+```
+php artisan module:seed
+```
+
+```
+php artisan module:seed blog
 ```
