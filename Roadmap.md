@@ -1,6 +1,6 @@
 The following are the planned features to be developed for each version.
 
-### 1.0
+### 1.0-beta
 
 - [x] Proper use of Service Providers to autoload modules
 - [x] `module:disable` Artisan command
