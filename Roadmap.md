@@ -1,4 +1,4 @@
-The following are the planned features to be developed for each version.
+The following are the planned features to be developed for each version. The stable v1.0 version will not be officially released until Laravel 5.0 is released to ensure everything is properly covered.
 
 ### 1.0-beta
 
@@ -13,7 +13,7 @@ The following are the planned features to be developed for each version.
 - [ ] `module:migrate-rollback` Artisan command
 - [x] `module:seed` Artisan command
 
-### 1.1
+### Wish List
 
 - [ ] Maintain modules either through the `module.json` files (flat) or via a database (database).
 - [ ] Add the ability to set multiple module locations. Great for when you want to maintain a "core" set of modules vs. add-on modules seperate from each other.
