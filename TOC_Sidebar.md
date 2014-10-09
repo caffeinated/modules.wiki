@@ -13,5 +13,6 @@
 * [`module:make`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemake-module)
 * [`module:make-migration`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemake-migration-module-table)
 * [`module:migrate`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-module)
+* [`module:migrate-refresh`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-refresh-module)
 * [`module:migrate-reset`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-reset-module)
 * [`module:seed`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduleseed-module)
