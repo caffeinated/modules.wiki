@@ -5,6 +5,7 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:make`](#modulemake-module)
 - [`module:make-migration`](#modulemake-migration-module-table)
 - [`module:migrate`](#modulemigrate-module)
+- [`module:migrate-refresh`](#modulemigrate-refresh-module)
 - [`module:migrate-reset`](#modulemigrate-reset-module)
 - [`module:seed`](#moduleseed-module)
 
@@ -81,6 +82,27 @@ php artisan module:migrate
 
 ```
 php artisan module:migrate blog --pretend
+```
+
+---
+
+#### module:migrate-refresh [MODULE]
+Reset and re-run all migrations for a specific or all modules.
+
+##### Arguments
+- [MODULE] - Module slug (optional) If not provided all modules will be refreshed.
+
+##### Parameters
+- `--database` - The database connection to use.
+- `--seed` - Indicates if the seed task should be re-run.
+
+##### Example
+```
+php artisan module:migrate-refresh
+```
+
+```
+php artisan module:migrate-refresh blog --seed
 ```
 
 ---
