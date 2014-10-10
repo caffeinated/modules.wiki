@@ -1,6 +1,6 @@
 The following are the planned features to be developed for each version. The stable v1.0 version will not be officially released until Laravel 5.0 is released to ensure everything is properly covered.
 
-### 1.0-beta
+### 1.0
 
 - [x] Proper use of Service Providers to autoload modules
 - [x] `module:disable` Artisan command
