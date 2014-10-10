@@ -13,25 +13,25 @@ The package is built with Laravel 5.0 in mind. Modules follow the same app struc
 ```
 laravel-project/
 	app/
-	|--	Modules/
-		|--	Blog/
+	|-- Modules/
+		|-- Blog/
 			|-- Config/
-			|--	Console/
+			|-- Console/
 			|-- Database/
 				|-- Migrations/
 				|-- Seeds/
-			|--	Http/
-				|--	Controllers/
-				|--	Filters/
-				|--	Requests/
-				|--	routes.php
-			|--	Providers/
+			|-- Http/
+				|-- Controllers/
+				|-- Middleware/
+				|-- Requests/
+				|-- routes.php
+			|-- Providers/
 				|-- BlogServiceProvider.php
 				|-- RouteServiceProvider.php
-			|--	Resources/
-				|--	Lang/
-				|--	Views/
-		|--	module.json
+			|-- Resources/
+				|-- Lang/
+				|-- Views/
+		|-- module.json
 ```
 
 ### module.json
