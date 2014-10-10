@@ -17,3 +17,4 @@ The following are the planned features to be developed for each version. The sta
 
 - [ ] Maintain modules either through the `module.json` files (flat) or via a database (database).
 - [ ] Add the ability to set multiple module locations. Great for when you want to maintain a "core" set of modules vs. add-on modules seperate from each other.
+- [ ] Give the ability for modules to utilize and pull in their own Composer resources. Installed and uninstalled where necessary alongside the module.
