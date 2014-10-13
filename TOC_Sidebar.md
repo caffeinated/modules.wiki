@@ -15,4 +15,5 @@
 * [`module:migrate`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-module)
 * [`module:migrate-refresh`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-refresh-module)
 * [`module:migrate-reset`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-reset-module)
+* [`module:migrate-rollback`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-rollback-module)
 * [`module:seed`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduleseed-module)
