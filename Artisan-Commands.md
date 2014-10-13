@@ -7,6 +7,7 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:migrate`](#modulemigrate-module)
 - [`module:migrate-refresh`](#modulemigrate-refresh-module)
 - [`module:migrate-reset`](#modulemigrate-reset-module)
+- [`module:migrate-rollback`](#modulemigrate-rollback-module)
 - [`module:seed`](#moduleseed-module)
 
 ---
@@ -115,6 +116,7 @@ Rollback all database migrations for a specific or all modules.
 
 ##### Parameters
 - `--database` - The database connection to use.
+- `--force` - Force the operation to run while in production.
 - `--pretend` - Dump the SQL queries that would be run.
 
 ##### Example
@@ -124,6 +126,28 @@ php artisan module:migrate-reset
 
 ```
 php artisan module:migrate-reset blog
+```
+
+---
+
+#### module:migrate-rollback [MODULE]
+Rollback the last database migrations for a specific or all modules.
+
+##### Arguments
+- [MODULE] - Module slug (optional) If not provided all module migrations will be rolled back.
+
+##### Parameters
+- `--database` - The database connection to use.
+- `--force` - Force the operation to run while in production.
+- `--pretend` - Dump the SQL queries that would be run.
+
+##### Example
+```
+php artisan module:migrate-rollback
+```
+
+```
+php artisan module:migrate-rollback blog
 ```
 
 ---
