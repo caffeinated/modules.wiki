@@ -8,6 +8,11 @@
 
 ---
 
+##### Facade Methods
+* [`Module::all()`](https://github.com/caffeinated/modules/wiki/Facade-Methods#moduleall)
+
+---
+
 ##### Artisan Commands
 * [`module:disable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduledisable-module)
 * [`module:enable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduleenable-module)
