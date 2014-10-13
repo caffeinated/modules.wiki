@@ -2,9 +2,9 @@
 1. [Home](https://github.com/caffeinated/modules/wiki)
 2. [Installation](https://github.com/caffeinated/modules/wiki/Installation)
 3. [Facade Methods](https://github.com/caffeinated/modules/wiki/Facade-Methods)
-3. [Artisan Commands](https://github.com/caffeinated/modules/wiki/Artisan-Commands)
-4. [Roadmap](https://github.com/caffeinated/modules/wiki/Roadmap)
-5. [Changelog](https://github.com/caffeinated/modules/wiki/Changelog)
+4. [Artisan Commands](https://github.com/caffeinated/modules/wiki/Artisan-Commands)
+5. [Roadmap](https://github.com/caffeinated/modules/wiki/Roadmap)
+6. [Changelog](https://github.com/caffeinated/modules/wiki/Changelog)
 
 ---
 
