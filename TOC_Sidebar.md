@@ -9,7 +9,7 @@
 ---
 
 ##### Facade Reference
-* [`Module::all()`](https://github.com/caffeinated/modules/wiki/Facade-Methods#moduleall)
+* [`Module::all()`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleall)
 
 ---
 
