@@ -13,7 +13,7 @@ Get all modules.
 
 ##### Example
 ```
-Module::all();
+$modules = Module::all();
 ```
 
 ---
@@ -29,5 +29,7 @@ Check if given module exists.
 
 ##### Example
 ```
-Module::has('blog');
+if (Module::has('blog')) {
+    return 'Module "blog" exists!';
+}
 ```
