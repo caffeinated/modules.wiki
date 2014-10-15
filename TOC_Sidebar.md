@@ -10,6 +10,7 @@
 
 ##### Facade Reference
 * [`Module::all()`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleall)
+* [`Module::has($slug)`](https://github.com/caffeinated/modules/wiki/Facade-Reference#modulehasslug)
 
 ---
 
