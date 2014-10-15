@@ -7,7 +7,26 @@ The Caffeinated Modules package comes with a handy Facade to make creating and m
 #### Module::all()
 Get all modules.
 
+##### Returns
+`Collection`
+
 ##### Example
 ```
-$modules = Module::all();
+Module::all();
+```
+
+---
+
+#### Module::has($slug)
+Check if given module exists.
+
+##### Parameters
+- `$slug` (string) Module slug. *Required*.
+
+##### Returns
+`bool`
+
+##### Example
+```
+Module::has('blog');
 ```
