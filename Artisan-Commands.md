@@ -2,6 +2,7 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 
 - [`module:disable`](#moduledisable-module)
 - [`module:enable`](#moduleenable-module)
+- [`module:list`](#modulelist)
 - [`module:make`](#modulemake-module)
 - [`module:make-migration`](#modulemake-migration-module-table)
 - [`module:migrate`](#modulemigrate-module)
@@ -34,6 +35,16 @@ Enable a module.
 ##### Example
 ```
 php artisan module:enable blog
+```
+
+---
+
+#### module:list
+List all application modules.
+
+##### Example
+```
+php artisan module:list
 ```
 
 ---
