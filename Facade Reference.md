@@ -1,7 +1,7 @@
 The Caffeinated Modules package comes with a handy Facade to make creating and managing modules easy within your code.
 
 - [`Module::all()`](#moduleall)
-- [`Module::has($slug)`](#modulehasslug)
+- [`Module::exists($slug)`](#moduleexistsslug)
 
 ---
 
@@ -18,7 +18,7 @@ $modules = Module::all();
 
 ---
 
-#### Module::has($slug)
+#### Module::exists($slug)
 Check if given module exists.
 
 ##### Parameters
@@ -29,7 +29,7 @@ Check if given module exists.
 
 ##### Example
 ```
-if (Module::has('blog')) {
+if (Module::exists('blog')) {
     return 'Module "blog" exists!';
 }
 ```
