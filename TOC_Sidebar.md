@@ -9,22 +9,22 @@
 ---
 
 ##### Facade Reference
-* [`Module::all()`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleall)
-* [`Module::exists($slug)`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleexistsslug)
-* [`Module::count()`](https://github.com/caffeinated/modules/wiki/Facade-Reference#modulecount)
-* [`Module::getPath()`]()
-* [`Module::setPath($path)`]()
-* [`Module::getNamespace()`]()
-* [`Module::getModulePath($slug)`]()
-* [`Module::getProperties($slug)`]()
-* [`Module::getProperty($property, $default)`]()
-* [`Module::setProperty($property, $value)`]()
-* [`Module::enabled()`]()
-* [`Module::disabled()`]()
-* [`Module::isEnabled($slug)`]()
-* [`Module::isDisabled($slug)`]()
-* [`Module::enable($slug)`]()
-* [`Module::disable($slug)`]()
+* [`all()`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleall)
+* [`exists($slug)`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleexistsslug)
+* [`count()`](https://github.com/caffeinated/modules/wiki/Facade-Reference#modulecount)
+* [`getPath()`]()
+* [`setPath($path)`]()
+* [`getNamespace()`]()
+* [`getModulePath($slug)`]()
+* [`getProperties($slug)`]()
+* [`getProperty($property, $default)`]()
+* [`setProperty($property, $value)`]()
+* [`enabled()`]()
+* [`disabled()`]()
+* [`isEnabled($slug)`]()
+* [`isDisabled($slug)`]()
+* [`enable($slug)`]()
+* [`disable($slug)`]()
 
 ---
 
