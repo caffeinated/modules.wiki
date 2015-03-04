@@ -1,3 +1,5 @@
+Artisan Commands
+================
 The Caffeinated Modules package comes with a handful of Artisan commands to make creating and managing modules easy.
 
 - [`module:disable`](#moduledisable-module)
@@ -5,89 +7,94 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:list`](#modulelist)
 - [`module:make`](#modulemake-module)
 - [`module:make-migration`](#modulemake-migration-module-table)
+- [`module:make-request`](#modulemake-request-module-name)
 - [`module:migrate`](#modulemigrate-module)
 - [`module:migrate-refresh`](#modulemigrate-refresh-module)
 - [`module:migrate-reset`](#modulemigrate-reset-module)
 - [`module:migrate-rollback`](#modulemigrate-rollback-module)
 - [`module:seed`](#moduleseed-module)
 
----
-
-#### module:disable [MODULE]
+## module:disable [MODULE]
 Disable a module. Disabling a module ensures it is not loaded during the boot process of your application.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug
 
-##### Example
+### Example
+
 ```
 php artisan module:disable blog
 ```
 
----
-
-#### module:enable [MODULE]
+## module:enable [MODULE]
 Enable a module.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug
 
-##### Example
+### Example
+
 ```
 php artisan module:enable blog
 ```
 
----
-
-#### module:list
+## module:list
 List all application modules.
 
-##### Example
+### Example
 ```
 php artisan module:list
 ```
 
----
-
-#### module:make [MODULE]
+## module:make [MODULE]
 Generate a new module. This will generate all the necessary folders and files needed to bootstrap your new module. The new module will be automatically enabled and work out of the box.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug
 
-##### Example
+### Example
+
 ```
 php artisan module:make blog
 ```
 
----
-
-#### module:make-migration [MODULE] [TABLE]
+## module:make-migration [MODULE] [TABLE]
 Create a new module migration file.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug
 - [TABLE] - Table to be created by migration file
 
-##### Example
+### Example
 ```
 php artisan module:make-migration blog posts
 ```
 
----
+## module:make-request [MODULE] [NAME]
+Create a new module form request class.
 
-#### module:migrate [MODULE]
+### Arguments
+- [MODULE] - Module slug
+- [NAME] - The name of the class
+
+### Example
+```
+php artisan module:make-request blog CreatePostRequest
+```
+
+## module:migrate [MODULE]
 Migrate the migrations from the specified module or from all modules.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug (optional) If not provided all module migrations will be ran.
 
-##### Parameters
+### Parameters
 - `--database` - The database connection to use.
 - `--pretend` - Dump the SQL queries that would be run.
 - `--seed` - Indicates if the seed task should be re-run.
 
-##### Example
+### Example
+
 ```
 php artisan module:migrate
 ```
@@ -96,19 +103,18 @@ php artisan module:migrate
 php artisan module:migrate blog --pretend
 ```
 
----
-
-#### module:migrate-refresh [MODULE]
+## module:migrate-refresh [MODULE]
 Reset and re-run all migrations for a specific or all modules.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug (optional) If not provided all modules will be refreshed.
 
-##### Parameters
+### Parameters
 - `--database` - The database connection to use.
 - `--seed` - Indicates if the seed task should be re-run.
 
-##### Example
+### Example
+
 ```
 php artisan module:migrate-refresh
 ```
@@ -117,20 +123,19 @@ php artisan module:migrate-refresh
 php artisan module:migrate-refresh blog --seed
 ```
 
----
-
-#### module:migrate-reset [MODULE]
+## module:migrate-reset [MODULE]
 Rollback all database migrations for a specific or all modules.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug (optional) If not provided all module migrations will be reset.
 
-##### Parameters
+### Parameters
 - `--database` - The database connection to use.
 - `--force` - Force the operation to run while in production.
 - `--pretend` - Dump the SQL queries that would be run.
 
-##### Example
+### Example
+
 ```
 php artisan module:migrate-reset
 ```
@@ -139,20 +144,19 @@ php artisan module:migrate-reset
 php artisan module:migrate-reset blog
 ```
 
----
-
-#### module:migrate-rollback [MODULE]
+## module:migrate-rollback [MODULE]
 Rollback the last database migrations for a specific or all modules.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug (optional) If not provided all module migrations will be rolled back.
 
-##### Parameters
+### Parameters
 - `--database` - The database connection to use.
 - `--force` - Force the operation to run while in production.
 - `--pretend` - Dump the SQL queries that would be run.
 
-##### Example
+### Example
+
 ```
 php artisan module:migrate-rollback
 ```
@@ -161,19 +165,18 @@ php artisan module:migrate-rollback
 php artisan module:migrate-rollback blog
 ```
 
----
-
-#### module:seed [MODULE]
+## module:seed [MODULE]
 Seed the database with records for a specific or all modules.
 
-##### Arguments
+### Arguments
 - [MODULE] - Module slug (optional) If not provided all module seeds will be ran.
 
-##### Parameters
+### Parameters
 - `--class` - The class name of the module's root seeder.
 - `--database` - The database connection to seed.
 
-##### Example
+### Example
+
 ```
 php artisan module:seed
 ```
