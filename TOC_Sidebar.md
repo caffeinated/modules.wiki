@@ -2,9 +2,10 @@
 1. [Home](Home)
 2. [Installation](Installation)
 3. [Configuration](Configuration)
-4. [Facade Reference](Facade-Reference)
-5. [Artisan Commands](Artisan-Commands)
-6. [Release Notes](Release-Notes)
+4. [Module Composer Support](Composer)
+5. [Facade Reference](Facade-Reference)
+6. [Artisan Commands](Artisan-Commands)
+7. [Release Notes](Release-Notes)
 
 ---
 
