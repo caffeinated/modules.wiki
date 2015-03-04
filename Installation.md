@@ -1,8 +1,9 @@
-# Installation
-Begin by installing the package through Composer. The best way to do this is through your terminal via Composer itself:
+Installation
+============
+Begin by installing the package through Composer. Simply add the following to your `composer.json` **require** config array, and run `composer update`:
 
 ```
-composer require caffeinated/modules
+"caffeinated/modules": "~1.0@dev"
 ```
 
 Once this operation is complete, simply add both the service provider and facade classes to your project's `config/app.php` file.

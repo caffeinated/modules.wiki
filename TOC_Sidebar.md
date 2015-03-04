@@ -1,18 +1,18 @@
 ##### Table of Contents
 1. [Home](Home)
-2. [Installation](https://github.com/caffeinated/modules/wiki/Installation)
-3. [Configuration](https://github.com/caffeinated/modules/wiki/Configuration)
-3. [Facade Reference](https://github.com/caffeinated/modules/wiki/Facade-Reference)
-4. [Artisan Commands](https://github.com/caffeinated/modules/wiki/Artisan-Commands)
-5. [Roadmap](https://github.com/caffeinated/modules/wiki/Roadmap)
-6. [Changelog](https://github.com/caffeinated/modules/wiki/Changelog)
+2. [Installation](Installation)
+3. [Configuration](Configuration)
+4. [Facade Reference](Facade-Reference)
+5. [Artisan Commands](Artisan-Commands)
+6. [Roadmap](Roadmap)
+7. [Changelog](Changelog)
 
 ---
 
 ##### Facade Reference
-* [`all`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleall)
-* [`exists`](https://github.com/caffeinated/modules/wiki/Facade-Reference#moduleexistsslug)
-* [`count`](https://github.com/caffeinated/modules/wiki/Facade-Reference#modulecount)
+* [`all`](Facade-Reference#moduleall)
+* [`exists`](Facade-Reference#moduleexistsslug)
+* [`count`](Facade-Reference#modulecount)
 * [`getPath`]()
 * [`setPath`]()
 * [`getNamespace`]()
@@ -30,13 +30,13 @@
 ---
 
 ##### Artisan Commands
-* [`module:disable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduledisable-module)
-* [`module:enable`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduleenable-module)
-* [`module:list`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulelist)
-* [`module:make`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemake-module)
-* [`module:make-migration`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemake-migration-module-table)
-* [`module:migrate`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-module)
-* [`module:migrate-refresh`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-refresh-module)
-* [`module:migrate-reset`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-reset-module)
-* [`module:migrate-rollback`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#modulemigrate-rollback-module)
-* [`module:seed`](https://github.com/caffeinated/modules/wiki/Artisan-Commands#moduleseed-module)
+* [`module:disable`](Artisan-Commands#moduledisable-module)
+* [`module:enable`](Artisan-Commands#moduleenable-module)
+* [`module:list`](Artisan-Commands#modulelist)
+* [`module:make`](Artisan-Commands#modulemake-module)
+* [`module:make-migration`](Artisan-Commands#modulemake-migration-module-table)
+* [`module:migrate`](Artisan-Commands#modulemigrate-module)
+* [`module:migrate-refresh`](Artisan-Commands#modulemigrate-refresh-module)
+* [`module:migrate-reset`](Artisan-Commands#modulemigrate-reset-module)
+* [`module:migrate-rollback`](Artisan-Commands#modulemigrate-rollback-module)
+* [`module:seed`](Artisan-Commands#moduleseed-module)
