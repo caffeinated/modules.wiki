@@ -12,7 +12,7 @@ The Caffeinated Modules package comes with a handy Facade to make creating and m
 - [`Module::isDisabled($slug)`](#moduleisdisabledslug)
 - [`Module::getProperties($slug)`](#modulegetpropertiesslug)
 - [`Module::getProperty($propertySlug)`](#modulegetpropertypropertyslug)
-- [`Module::setProperty($propertySlug, $value)`](#modulesetpropertypropertyslugvalue)
+- [`Module::setProperty($propertySlug, $value)`](#modulesetpropertypropertyslug-value)
 
 ## Module::all()
 Get all modules.
