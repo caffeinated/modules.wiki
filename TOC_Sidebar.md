@@ -4,7 +4,7 @@
 3. [Configuration](Configuration)
 4. [Facade Reference](Facade-Reference)
 5. [Artisan Commands](Artisan-Commands)
-6. [Changelog](Changelog)
+6. [Release Notes](Release-Notes)
 
 ---
 
