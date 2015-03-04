@@ -10,18 +10,18 @@
 ---
 
 ##### Facade Reference
-- [`all()`](Facade-Reference#moduleall)
-- [`count()`](Facade-Reference#modulecount)
-- [`exists($slug)`](Facade-Reference#moduleexistsslug)
-- [`enabled()`](Facade-Reference#moduleenabled)
-- [`disabled()`](Facade-Reference#moduledisabled)
-- [`enable($slug)`](Facade-Reference#moduleenableslug)
-- [`disable($slug)`](Facade-Reference#moduledisableslug)
-- [`isEnabled($slug)`](Facade-Reference#moduleisenabledslug)
-- [`isDisabled($slug)`](Facade-Reference#moduleisdisabledslug)
-- [`getProperties($slug)`](Facade-Reference#modulegetpropertiesslug)
-- [`getProperty($propertySlug)`](Facade-Reference#modulegetpropertypropertyslug)
-- [`setProperty($propertySlug, $value)`](Facade-Reference#modulesetpropertypropertyslug-value)
+- [`all`](Facade-Reference#moduleall)
+- [`count`](Facade-Reference#modulecount)
+- [`exists`](Facade-Reference#moduleexistsslug)
+- [`enabled`](Facade-Reference#moduleenabled)
+- [`disabled`](Facade-Reference#moduledisabled)
+- [`enable`](Facade-Reference#moduleenableslug)
+- [`disable`](Facade-Reference#moduledisableslug)
+- [`isEnabled`](Facade-Reference#moduleisenabledslug)
+- [`isDisabled`](Facade-Reference#moduleisdisabledslug)
+- [`getProperties`](Facade-Reference#modulegetpropertiesslug)
+- [`getProperty`](Facade-Reference#modulegetpropertypropertyslug)
+- [`setProperty`](Facade-Reference#modulesetpropertypropertyslug-value)
 
 ---
 
