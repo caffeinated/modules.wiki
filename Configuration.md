@@ -1,0 +1,32 @@
+Configuration
+=============
+Caffeinated Modules comes bundled with a config file that you may publish and customize.
+
+Publishing The Config File
+--------------------------
+To publish the bundled config file, simply run Laravel's `vendor:publish` Artisan command:
+
+```
+php artisan vendor:publish
+```
+
+This will copy the bundled config file to `config/modules.php`.
+
+Configuration Options
+---------------------
+
+### Path to Modules
+You may define the path where you'd like to store your modules.
+
+```php
+'path' => app_path('Modules'),
+```
+
+### Module's Base Namespace
+Define the base namespace for your modules.
+
+```php
+'namespace' => 'App\Modules\\'
+```
+
+> **Note:** Be sure to update this path if you move your modules to another directory.
