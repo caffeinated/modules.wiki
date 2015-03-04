@@ -1,5 +1,5 @@
 ##### Table of Contents
-1. [Home](Home.md)
+1. [Home](Home)
 2. [Installation](https://github.com/caffeinated/modules/wiki/Installation)
 3. [Configuration](https://github.com/caffeinated/modules/wiki/Configuration)
 3. [Facade Reference](https://github.com/caffeinated/modules/wiki/Facade-Reference)
