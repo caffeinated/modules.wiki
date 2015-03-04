@@ -42,4 +42,4 @@ Now, for every module that requires their own composer dependencies to be instal
 }
 ```
 
-Then simply run `composer update` per normal! Wikimedia's composer merge plugin will automatically parse all of your modules composer.json files and merge them with your main composer.json file dynamically.
+Then simply run `composer update` per normal! Wikimedia's composer merge plugin will automatically parse all of your modules `composer.json` files and merge them with your main `composer.json` file dynamically.
