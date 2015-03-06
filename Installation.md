@@ -3,7 +3,7 @@ Installation
 Begin by installing the package through Composer. Simply add the following to your `composer.json` **require** config array, and run `composer update`:
 
 ```
-"caffeinated/modules": "~1.0@dev"
+"caffeinated/modules": "~1.0"
 ```
 
 Once this operation is complete, simply add both the service provider and facade classes to your project's `config/app.php` file.
