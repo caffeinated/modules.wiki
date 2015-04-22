@@ -6,12 +6,12 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:enable`](#moduleenable-module)
 - [`module:list`](#modulelist)
 - [`module:make`](#modulemake-module)
-- [`module:make:migration`](#modulemake-migration-module-table)
-- [`module:make:request`](#modulemake-request-module-name)
+- [`module:make:migration`](#modulemakemigration-module-table)
+- [`module:make:request`](#modulemakerequest-module-name)
 - [`module:migrate`](#modulemigrate-module)
-- [`module:migrate:refresh`](#modulemigrate-refresh-module)
-- [`module:migrate:reset`](#modulemigrate-reset-module)
-- [`module:migrate:rollback`](#modulemigrate-rollback-module)
+- [`module:migrate:refresh`](#modulemigraterefresh-module)
+- [`module:migrate:reset`](#modulemigratereset-module)
+- [`module:migrate:rollback`](#modulemigraterollback-module)
 - [`module:seed`](#moduleseed-module)
 
 ## module:disable [MODULE]
