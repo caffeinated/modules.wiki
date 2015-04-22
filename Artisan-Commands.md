@@ -6,12 +6,12 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:enable`](#moduleenable-module)
 - [`module:list`](#modulelist)
 - [`module:make`](#modulemake-module)
-- [`module:make-migration`](#modulemake-migration-module-table)
-- [`module:make-request`](#modulemake-request-module-name)
+- [`module:make:migration`](#modulemake-migration-module-table)
+- [`module:make:request`](#modulemake-request-module-name)
 - [`module:migrate`](#modulemigrate-module)
-- [`module:migrate-refresh`](#modulemigrate-refresh-module)
-- [`module:migrate-reset`](#modulemigrate-reset-module)
-- [`module:migrate-rollback`](#modulemigrate-rollback-module)
+- [`module:migrate:refresh`](#modulemigrate-refresh-module)
+- [`module:migrate:reset`](#modulemigrate-reset-module)
+- [`module:migrate:rollback`](#modulemigrate-rollback-module)
 - [`module:seed`](#moduleseed-module)
 
 ## module:disable [MODULE]
@@ -103,7 +103,7 @@ php artisan module:migrate
 php artisan module:migrate blog --pretend
 ```
 
-## module:migrate-refresh [MODULE]
+## module:migrate:refresh [MODULE]
 Reset and re-run all migrations for a specific or all modules.
 
 ### Arguments
@@ -116,14 +116,14 @@ Reset and re-run all migrations for a specific or all modules.
 ### Example
 
 ```
-php artisan module:migrate-refresh
+php artisan module:migrate:refresh
 ```
 
 ```
-php artisan module:migrate-refresh blog --seed
+php artisan module:migrate:refresh blog --seed
 ```
 
-## module:migrate-reset [MODULE]
+## module:migrate:reset [MODULE]
 Rollback all database migrations for a specific or all modules.
 
 ### Arguments
@@ -137,14 +137,14 @@ Rollback all database migrations for a specific or all modules.
 ### Example
 
 ```
-php artisan module:migrate-reset
+php artisan module:migrate:reset
 ```
 
 ```
-php artisan module:migrate-reset blog
+php artisan module:migrate:reset blog
 ```
 
-## module:migrate-rollback [MODULE]
+## module:migrate:rollback [MODULE]
 Rollback the last database migrations for a specific or all modules.
 
 ### Arguments
@@ -158,11 +158,11 @@ Rollback the last database migrations for a specific or all modules.
 ### Example
 
 ```
-php artisan module:migrate-rollback
+php artisan module:migrate:rollback
 ```
 
 ```
-php artisan module:migrate-rollback blog
+php artisan module:migrate:rollback blog
 ```
 
 ## module:seed [MODULE]
