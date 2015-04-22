@@ -58,7 +58,7 @@ Generate a new module. This will generate all the necessary folders and files ne
 php artisan module:make blog
 ```
 
-## module:make-migration [MODULE] [TABLE]
+## module:make:migration [MODULE] [TABLE]
 Create a new module migration file.
 
 ### Arguments
@@ -67,10 +67,10 @@ Create a new module migration file.
 
 ### Example
 ```
-php artisan module:make-migration blog posts
+php artisan module:make:migration blog posts
 ```
 
-## module:make-request [MODULE] [NAME]
+## module:make:request [MODULE] [NAME]
 Create a new module form request class.
 
 ### Arguments
@@ -79,7 +79,7 @@ Create a new module form request class.
 
 ### Example
 ```
-php artisan module:make-request blog CreatePostRequest
+php artisan module:make:request blog CreatePostRequest
 ```
 
 ## module:migrate [MODULE]
