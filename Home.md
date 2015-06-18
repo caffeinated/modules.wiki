@@ -11,7 +11,7 @@ The package follows the FIG standards [**PSR-1**](https://github.com/php-fig/fig
 
 Module Structure
 ----------------
-The package is built with Laravel 5.0 in mind. Modules follow the same app structure adopted with the latest version of Laravel, ensuring that modules feel like a natural part of your application.
+The package is built with Laravel 5 in mind. Modules follow the same app structure adopted with the latest version of Laravel, ensuring that modules feel like a natural part of your application.
 
 ```
 laravel-project/
