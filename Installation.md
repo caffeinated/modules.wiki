@@ -1,5 +1,3 @@
-Installation
-============
 Begin by installing the package through Composer. Depending on what version of Laravel you are using (5.0 or 5.1), you'll want to pull in the `~1.0` or `~2.0` release, respectively:
 
 #### Laravel 5.0.x
