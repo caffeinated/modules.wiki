@@ -1,5 +1,3 @@
-Facade Reference
-================
 The Caffeinated Modules package comes with a handy Facade to make creating and managing modules easy within your code.
 
 - [`Module::all()`](#moduleall)
@@ -45,21 +43,43 @@ $modules = Module::slugs();
 Get modules based on where clause.
 
 ### Parameters
-- `$key` (string) Module property. *Required*.
+- `$key` (string) Module property key. *Required*.
 - `$value` (mixed) Value to match. *Required*.
 
 ### Returns
 `Collection`
 
-## Module::count()
-Returns a count of all modules.
+### Example
+```php
+$blogModule = Module::where('slug', 'blog');
+```
+
+## Module::sortBy($key)
+Sort modules by the given key in ascending order.
+
+### Parameters
+- `$key` (string) Module property key. *Required*.
 
 ### Returns
-`int`
+`Collection`
 
 ### Example
 ```php
-$moduleCount = Module::count();
+$orderedModules = Module::sortBy('order');
+```
+
+## Module::sortByDesc($key)
+Sort modules by the given key in descending order.
+
+### Parameters
+- `$key` (string) Module property key. *Required*.
+
+### Returns
+`Collection`
+
+### Example
+```php
+$orderedModules = Module::sortByDesc('order');
 ```
 
 ## Module::exists($slug)
@@ -78,11 +98,66 @@ if (Module::exists('blog')) {
 }
 ```
 
+## Module::count()
+Returns a count of all modules.
+
+### Returns
+`int`
+
+### Example
+```php
+$moduleCount = Module::count();
+```
+
+## Module::getProperties($slug)
+Returns the modules defined properties.
+
+### Parameters
+- `$slug` (string) Module slug. *Required*.
+
+### Returns
+`Collection`
+
+### Example
+```php
+$moduleProperties = Module::getProperties('blog');
+```
+
+## Module::getProperty($property, $default)
+Returns the given module property.
+
+### Parameters
+- `$property` (string) Module property slug in the following format: `moduleSlug::propertyKey`. *Required*.
+- `$default` (mixed) The default value if the defined property does not exist.
+
+### Returns
+`mixed`
+
+### Example
+```php
+$moduleName = Module::getProperty('blog::name', 'Blog');
+```
+
+## Module::setProperty($property, $value)
+Set the given module property value.
+
+### Parameters
+- `$propertySlug` (string) Module property slug in the following format: `moduleSlug::propertyKey`. *Required*.
+- `$value` (mixed) The new property value to be saved. *Required*
+
+### Returns
+`bool`
+
+### Example
+```php
+Module::setProperty('blog::description', 'This is a new description for the blog module.');
+```
+
 ## Module::enabled()
 Gets all enabled modules.
 
 ### Returns
-`array`
+`Collection`
 
 ### Example
 ```php
@@ -93,39 +168,11 @@ $enabledModules = Module::enabled();
 Gets all disabled modules.
 
 ### Returns
-`array`
+`Collection`
 
 ### Example
 ```php
 $disabledModules = Module::disabled();
-```
-
-## Module::enable($slug)
-Enable the specified module.
-
-### Parameters
-- `$slug` (string) Module slug. *Required*.
-
-### Returns
-`bool`
-
-### Example
-```php
-Module::enable('blog');
-```
-
-## Module::disable($slug)
-Disable the specified module.
-
-### Parameters
-- `$slug` (string) Module slug. *Required*
-
-### Returns
-`bool`
-
-### Example
-```php
-Module::disable('blog');
 ```
 
 ## Module::isEnabled($slug)
@@ -160,45 +207,30 @@ if (Module::isDisabled('blog')) {
 }
 ```
 
-## Module::getProperties($slug)
-Retrieves all properties from specified module's `module.json` manifest file.
+## Module::enable($slug)
+Enable the specified module.
 
 ### Parameters
 - `$slug` (string) Module slug. *Required*.
-
-### Returns
-`array`
-
-### Example
-```php
-$moduleProperties = Module::getProperties('blog');
-```
-
-## Module::getProperty($propertySlug)
-Retrieves the specified module property value.
-
-### Parameters
-- `$propertySlug` (string) Module property slug in the following format: `moduleSlug::propertyKey`. *Required*.
-
-### Returns
-`mixed`
-
-### Example
-```php
-$moduleName = Module::getProperty('blog::name');
-```
-
-## Module::setProperty($propertySlug, $value)
-Sets the specified module property value.
-
-### Parameters
-- `$propertySlug` (string) Module property slug in the following format: `moduleSlug::propertyKey`. *Required*.
-- `$value` (mixed) The new property value to be saved. *Required*
 
 ### Returns
 `bool`
 
 ### Example
 ```php
-Module::setProperty('blog::description', 'This is a new description for the blog module.');
+Module::enable('blog');
+```
+
+## Module::disable($slug)
+Disable the specified module.
+
+### Parameters
+- `$slug` (string) Module slug. *Required*
+
+### Returns
+`bool`
+
+### Example
+```php
+Module::disable('blog');
 ```
