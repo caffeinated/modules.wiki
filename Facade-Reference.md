@@ -3,17 +3,21 @@ Facade Reference
 The Caffeinated Modules package comes with a handy Facade to make creating and managing modules easy within your code.
 
 - [`Module::all()`](#moduleall)
-- [`Module::count()`](#modulecount)
+- [`Module::slugs()`](#moduleslugs)
+- [`Module::where($key, $value)`](#modulewherekey-value)
+- [`Module::sortBy($key)`](#modulesortbykey)
+- [`Module::sortByDesc($key)`](#modulesortdescbykey)
 - [`Module::exists($slug)`](#moduleexistsslug)
+- [`Module::count()`](#modulecount)
+- [`Module::getProperties($slug)`](#modulegetpropertiesslug)
+- [`Module::getProperty($property, $default)`](#modulegetpropertyproperty-default)
+- [`Module::setProperty($property, $value)`](#modulesetpropertyproperty-value)
 - [`Module::enabled()`](#moduleenabled)
 - [`Module::disabled()`](#moduledisabled)
-- [`Module::enable($slug)`](#moduleenableslug)
-- [`Module::disable($slug)`](#moduledisableslug)
 - [`Module::isEnabled($slug)`](#moduleisenabledslug)
 - [`Module::isDisabled($slug)`](#moduleisdisabledslug)
-- [`Module::getProperties($slug)`](#modulegetpropertiesslug)
-- [`Module::getProperty($propertySlug)`](#modulegetpropertypropertyslug)
-- [`Module::setProperty($propertySlug, $value)`](#modulesetpropertypropertyslug-value)
+- [`Module::enable($slug)`](#moduleenableslug)
+- [`Module::disable($slug)`](#moduledisableslug)
 
 ## Module::all()
 Get all modules.
@@ -25,6 +29,27 @@ Get all modules.
 ```php
 $modules = Module::all();
 ```
+
+## Module::slugs()
+Get all module slugs.
+
+### Returns
+`Collection`
+
+### Example
+```php
+$modules = Module::slugs();
+```
+
+## Module::where($key, $value)
+Get modules based on where clause.
+
+### Parameters
+- `$key` (string) Module property. *Required*.
+- `$value` (mixed) Value to match. *Required*.
+
+### Returns
+`Collection`
 
 ## Module::count()
 Returns a count of all modules.
