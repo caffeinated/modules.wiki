@@ -11,17 +11,21 @@
 
 ##### Facade Reference
 - [`all`](Facade-Reference#moduleall)
-- [`count`](Facade-Reference#modulecount)
+- [`slugs`](Facade-Reference#moduleslugs)
+- [`where`](Facade-Reference#modulewherekey-value)
+- [`sortBy`](Facade-Reference#modulesortbykey)
+- [`sortByDesc`](Facade-Reference#modulesortbydesckey)
 - [`exists`](Facade-Reference#moduleexistsslug)
+- [`count`](Facade-Reference#modulecount)
+- [`getProperties`](Facade-Reference#modulegetpropertiesslug)
+- [`getProperty`](Facade-Reference#modulegetpropertyproperty-default)
+- [`setProperty`](Facade-Reference#modulesetpropertyproperty-value)
 - [`enabled`](Facade-Reference#moduleenabled)
 - [`disabled`](Facade-Reference#moduledisabled)
-- [`enable`](Facade-Reference#moduleenableslug)
-- [`disable`](Facade-Reference#moduledisableslug)
 - [`isEnabled`](Facade-Reference#moduleisenabledslug)
 - [`isDisabled`](Facade-Reference#moduleisdisabledslug)
-- [`getProperties`](Facade-Reference#modulegetpropertiesslug)
-- [`getProperty`](Facade-Reference#modulegetpropertypropertyslug)
-- [`setProperty`](Facade-Reference#modulesetpropertypropertyslug-value)
+- [`enable`](Facade-Reference#moduleenableslug)
+- [`disable`](Facade-Reference#moduledisableslug)
 
 ---
 
