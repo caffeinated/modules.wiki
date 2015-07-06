@@ -1,10 +1,12 @@
+Facade Reference
+================
 The Caffeinated Modules package comes with a handy Facade to make creating and managing modules easy within your code.
 
 - [`Module::all()`](#moduleall)
 - [`Module::slugs()`](#moduleslugs)
 - [`Module::where($key, $value)`](#modulewherekey-value)
 - [`Module::sortBy($key)`](#modulesortbykey)
-- [`Module::sortByDesc($key)`](#modulesortdescbykey)
+- [`Module::sortByDesc($key)`](#modulesortbydesckey)
 - [`Module::exists($slug)`](#moduleexistsslug)
 - [`Module::count()`](#modulecount)
 - [`Module::getProperties($slug)`](#modulegetpropertiesslug)
