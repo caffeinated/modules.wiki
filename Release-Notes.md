@@ -8,8 +8,13 @@ Release Notes
 - [Caffeinated Modules 2.1.1](#2.1.1)
 - [Caffeinated Modules 2.1.2](#2.1.2)
 - [Caffeinated Modules 2.1.3](#2.1.3)
+- [Caffeinated Modules 2.1.4](#2.1.4)
 
 ---
+
+Caffeinated Modules 2.1.4
+-------------------------
+- Fixed [[#85](https://github.com/caffeinated/modules/issues/85)] ModuleMigrateResetCommand using deprecated `getByEnabled()` method
 
 Caffeinated Modules 2.1.3
 -------------------------
@@ -21,7 +26,7 @@ Caffeinated Modules 2.1.2
 
 Caffeinated Modules 2.1.1
 -------------------------
-- Fixed [[#80](https://github.com/caffeinated/modules/issues/80)] FIX ModulesSeedCommad.php
+- Fixed [[#80](https://github.com/caffeinated/modules/issues/80)] ModulesSeedCommad using deprecated `getByEnabled()` method
 
 Caffeinated Modules 2.1
 -----------------------
