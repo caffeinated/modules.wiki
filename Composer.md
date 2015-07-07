@@ -32,13 +32,11 @@ Now, for every module that requires their own composer dependencies to be instal
     "description": "Yourapplication Users module.",
     "keywords": ["yourapplication", "module", "users"],
     "require": {
-        "caffeinated/shinobi": "~1.0"
+        "caffeinated/shinobi": "~2.0"
     },
     "config": {
         "preferred-install": "dist"
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+    }
 }
 ```
 
