@@ -12,6 +12,12 @@ php artisan vendor:publish
 
 This will copy the bundled config file to `config/modules.php`.
 
+You can specify the group tag when publishing the config file using this command:
+
+```
+php artisan vendor:publish --tag=config
+```
+
 Configuration Options
 ---------------------
 
