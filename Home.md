@@ -1,6 +1,6 @@
 Introduction
 ============
-Caffeinated Modules is a simple package to allow the means to **separate your Laravel application out into modules**. Each module is **completely self-contained** allowing the ability to simply drop a module in for use.
+Caffeinated Modules is a simple package that allows the means to **separate your Laravel application out into modules**. Each module is **completely self-contained** allowing the ability to simply drop a module in for use.
 
 The package follows the FIG standards [**PSR-1**](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md), [**PSR-2**](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md), and [**PSR-4**](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md) to ensure a high level of interoperability between shared PHP code. At the moment the package is **not unit tested**, but is planned to be covered later down the road.
 
