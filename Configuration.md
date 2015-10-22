@@ -36,3 +36,8 @@ Define the base namespace for your modules.
 ```
 
 > **Note:** Be sure to update this path if you move your modules to another directory.
+
+### To move modules folder.
+* Change configuration above.
+* Add auto load namespace match folder in **composer.json** file. For example: `"Modules\\": "modules/"`. This will be move modules folder to Laravel base path.
+* Run command `composer dump-autoload` in where **composer.json** installed.
