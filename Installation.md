@@ -6,8 +6,6 @@ composer require caffeinated/modules=~2.0
 
 Once this operation is complete, simply add both the service provider and facade classes to your project's `config/app.php` file:
 
-```
-
 #### Service Provider
 ```php
 Caffeinated\Modules\ModulesServiceProvider::class,
