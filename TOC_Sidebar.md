@@ -4,10 +4,11 @@
 3. [Configuration](Configuration)
 4. [Resources](Resources)
 5. [Public Assets](Public-Assets)
-6. [Module Composer Support](Composer)
-7. [Facade Reference](Facade-Reference)
-8. [Artisan Commands](Artisan-Commands)
-9. [Release Notes](Release-Notes)
+6. [Provided Middleware](Provided-Middleware)
+7. [Module Composer Support](Composer)
+8. [Facade Reference](Facade-Reference)
+9. [Artisan Commands](Artisan-Commands)
+10. [Release Notes](Release-Notes)
 
 ---
 
