@@ -1,5 +1,3 @@
-Artisan Commands
-================
 The Caffeinated Modules package comes with a handful of Artisan commands to make creating and managing modules easy.
 
 - [`module:disable`](#moduledisable-module)
@@ -13,6 +11,8 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:migrate:reset`](#modulemigratereset-module)
 - [`module:migrate:rollback`](#modulemigraterollback-module)
 - [`module:seed`](#moduleseed-module)
+
+---
 
 ## module:disable [MODULE]
 Disable a module. Disabling a module ensures it is not loaded during the boot process of your application.
