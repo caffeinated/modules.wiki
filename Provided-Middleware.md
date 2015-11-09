@@ -7,7 +7,9 @@ Caffeinated Modules comes bundled with middleware that you may use within your a
 ## Identify Module
 The **Identify Module** middleware provides the means to pull and store module manifest information within the session on each page load. This provides the means to identify routes from specific modules.
 
-### Middleware
+### Register
+Simply register as a route middleware with a short-hand key in your `app/Http/Kernel.php` file.
+
 ```php
 protected $routeMiddleware = [
     ...
@@ -16,6 +18,8 @@ protected $routeMiddleware = [
 ```
 
 ### Usage
+Now, you may simply use the `middleware` key in the route options array. The **IdentifyModule** middleware expects the slug of the module to be passed along in order to locate and load the relevant manifest information.
+
 ```php
 Route::group(['prefix' => 'blog', 'middleware' => ['module:blog']], function() {
     Route::get('/', function() {
@@ -28,6 +32,8 @@ Route::group(['prefix' => 'blog', 'middleware' => ['module:blog']], function() {
 ```
 
 ### Results
+If you `dd()` your session, you'll see that you have a new `module` array key with your module's manifest information available.
+
 ```
 "This is the Blog module index page."
 array:2 [▼
