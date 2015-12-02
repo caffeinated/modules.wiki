@@ -34,7 +34,7 @@ laravel-project/
 			|-- Resources/
 				|-- Lang/
 				|-- Views/
-		|-- module.json
+			|-- module.json
 ```
 
 Manifest File
