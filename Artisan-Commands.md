@@ -6,6 +6,7 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:make`](#modulemake-module)
 - [`module:make:migration`](#modulemakemigration-module-table)
 - [`module:make:request`](#modulemakerequest-module-name)
+- [`module:make:controller`](#modulemakecontroller-module-name)
 - [`module:migrate`](#modulemigrate-module)
 - [`module:migrate:refresh`](#modulemigraterefresh-module)
 - [`module:migrate:reset`](#modulemigratereset-module)
@@ -80,6 +81,18 @@ Create a new module form request class.
 ### Example
 ```
 php artisan module:make:request blog CreatePostRequest
+```
+
+## module:make:controller [MODULE] [NAME]
+Create a new module controller class.
+
+### Arguments
+- [MODULE] - Module slug
+- [NAME] - The name of the class
+
+### Example
+```
+php artisan module:make:controller blog PostController
 ```
 
 ## module:migrate [MODULE]
