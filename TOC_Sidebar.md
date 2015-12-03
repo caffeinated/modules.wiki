@@ -39,6 +39,7 @@
 - [`module:make`](Artisan-Commands#modulemake-module)
 - [`module:make:migration`](Artisan-Commands#modulemakemigration-module-table)
 - [`module:make:request`](Artisan-Commands#modulemakerequest-module-name)
+- [`module:make:controller`](Artisan-Commands#modulemakecontroller-module-name)
 - [`module:migrate`](Artisan-Commands#modulemigrate-module)
 - [`module:migrate:refresh`](Artisan-Commands#modulemigraterefresh-module)
 - [`module:migrate:reset`](Artisan-Commands#modulemigratereset-module)
