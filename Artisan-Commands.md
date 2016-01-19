@@ -13,6 +13,8 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`module:migrate:rollback`](#modulemigraterollback-module)
 - [`module:seed`](#moduleseed-module)
 
+Note: to add Artisan commands to a module, call the `commands()` method in the `register()` method of the module's ServiceProvider. It takes a list of class names of the module's Commands.
+
 ---
 
 ## module:disable [MODULE]
