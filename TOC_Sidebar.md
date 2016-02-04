@@ -33,13 +33,17 @@
 ---
 
 ##### Artisan Commands
-- [`module:disable`](Artisan-Commands#moduledisable-module)
-- [`module:enable`](Artisan-Commands#moduleenable-module)
-- [`module:list`](Artisan-Commands#modulelist)
-- [`module:make`](Artisan-Commands#modulemake-module)
+
+###### Generators
 - [`module:make:migration`](Artisan-Commands#modulemakemigration-module-table)
 - [`module:make:request`](Artisan-Commands#modulemakerequest-module-name)
 - [`module:make:controller`](Artisan-Commands#modulemakecontroller-module-name)
+- [`make:module`](Artisan-Commands#modulemake-module)
+
+###### Module Specific
+- [`module:disable`](Artisan-Commands#moduledisable-module)
+- [`module:enable`](Artisan-Commands#moduleenable-module)
+- [`module:list`](Artisan-Commands#modulelist)
 - [`module:migrate`](Artisan-Commands#modulemigrate-module)
 - [`module:migrate:refresh`](Artisan-Commands#modulemigraterefresh-module)
 - [`module:migrate:reset`](Artisan-Commands#modulemigratereset-module)
