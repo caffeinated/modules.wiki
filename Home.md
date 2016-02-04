@@ -47,8 +47,7 @@ Along with the structure, every module has a `module.json` manifest file. This m
 	"name": "Blog",
 	"description": "Only the best blog module in the world!",
 	"version": "1.0",
-	"order": 1,
-	"enabled": true
+	"order": 1
 }
 ```
 
@@ -57,4 +56,3 @@ Along with the structure, every module has a `module.json` manifest file. This m
 - **description** - A description of the module. *Not required.*
 - **version** - The module's version. *Not required.*
 - **order** - The order in which the module will be loaded. *Not required*
-- **enabled** - Boolean value that determines if the module should be autoloaded or not at the start of your application.
