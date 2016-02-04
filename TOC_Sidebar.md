@@ -35,10 +35,10 @@
 ##### Artisan Commands
 
 ###### Generators
-- [`module:make:migration`](Artisan-Commands#modulemakemigration-module-table)
-- [`module:make:request`](Artisan-Commands#modulemakerequest-module-name)
-- [`module:make:controller`](Artisan-Commands#modulemakecontroller-module-name)
-- [`make:module`](Artisan-Commands#modulemake-module)
+- [`make:module`](Artisan-Commands#makemodule-slug)
+- [`make:module:controller`](Artisan-Commands#makemodulecontroller-slug-name)
+- [`make:module:migration`](Artisan-Commands#makemodulemigration-slug-table)
+- [`make:module:request`](Artisan-Commands#makemodulerequest-slug-name)
 
 ###### Module Specific
 - [`module:disable`](Artisan-Commands#moduledisable-module)
