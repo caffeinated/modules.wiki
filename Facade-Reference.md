@@ -9,9 +9,9 @@ The Caffeinated Modules package comes with a handy Facade to make creating and m
 - [`Module::sortByDesc($key)`](#modulesortbydesckey)
 - [`Module::exists($slug)`](#moduleexistsslug)
 - [`Module::count()`](#modulecount)
-- [`Module::getProperties($slug)`](#modulegetpropertiesslug)
-- [`Module::getProperty($property, $default)`](#modulegetpropertyproperty-default)
-- [`Module::setProperty($property, $value)`](#modulesetpropertyproperty-value)
+- [`Module::getManifest($slug)`](#modulegetmanifestslug)
+- [`Module::get($property, $default)`](#modulegetproperty-default)
+- [`Module::set($property, $value)`](#modulesetproperty-value)
 - [`Module::enabled()`](#moduleenabled)
 - [`Module::disabled()`](#moduledisabled)
 - [`Module::isEnabled($slug)`](#moduleisenabledslug)
@@ -111,7 +111,7 @@ Returns a count of all modules.
 $moduleCount = Module::count();
 ```
 
-## Module::getProperties($slug)
+## Module::getManifest($slug)
 Returns the modules defined properties.
 
 ### Parameters
@@ -122,11 +122,11 @@ Returns the modules defined properties.
 
 ### Example
 ```php
-$moduleProperties = Module::getProperties('blog');
+$moduleManifest = Module::getManifest('blog');
 ```
 
-## Module::getProperty($property, $default)
-Returns the given module property.
+## Module::get($property, $default)
+Returns the given module manifest property.
 
 ### Parameters
 - `$property` (string) Module property slug in the following format: `moduleSlug::propertyKey`. *Required*.
@@ -137,11 +137,11 @@ Returns the given module property.
 
 ### Example
 ```php
-$moduleName = Module::getProperty('blog::name', 'Blog');
+$moduleName = Module::get('blog::name', 'Blog');
 ```
 
-## Module::setProperty($property, $value)
-Set the given module property value.
+## Module::set($property, $value)
+Set the given module manifest property value.
 
 ### Parameters
 - `$propertySlug` (string) Module property slug in the following format: `moduleSlug::propertyKey`. *Required*.
@@ -152,7 +152,7 @@ Set the given module property value.
 
 ### Example
 ```php
-Module::setProperty('blog::description', 'This is a new description for the blog module.');
+Module::set('blog::description', 'This is a new description for the blog module.');
 ```
 
 ## Module::enabled()
