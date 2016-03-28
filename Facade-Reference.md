@@ -9,9 +9,9 @@ The Caffeinated Modules package comes with a handy Facade to make creating and m
 - [`Module::sortByDesc($key)`](#modulesortbydesckey)
 - [`Module::exists($slug)`](#moduleexistsslug)
 - [`Module::count()`](#modulecount)
-- [`Module::getManifest($slug)`](#modulegetmanifestslug)
-- [`Module::get($property, $default)`](#modulegetproperty-default)
-- [`Module::set($property, $value)`](#modulesetproperty-value)
+- [`Module::getProperties($slug)`](#modulegetmanifestslug)
+- [`Module::getProperty($property, $default)`](#modulegetproperty-default)
+- [`Module::setProperty($property, $value)`](#modulesetproperty-value)
 - [`Module::enabled()`](#moduleenabled)
 - [`Module::disabled()`](#moduledisabled)
 - [`Module::isEnabled($slug)`](#moduleisenabledslug)
@@ -111,7 +111,7 @@ Returns a count of all modules.
 $moduleCount = Module::count();
 ```
 
-## Module::getManifest($slug)
+## Module::getProperties($slug)
 Returns the modules defined properties.
 
 ### Parameters
@@ -125,7 +125,7 @@ Returns the modules defined properties.
 $moduleManifest = Module::getManifest('blog');
 ```
 
-## Module::get($property, $default)
+## Module::getProperty($property, $default)
 Returns the given module manifest property.
 
 ### Parameters
@@ -140,7 +140,7 @@ Returns the given module manifest property.
 $moduleName = Module::get('blog::name', 'Blog');
 ```
 
-## Module::set($property, $value)
+## Module::setProperty($property, $value)
 Set the given module manifest property value.
 
 ### Parameters
