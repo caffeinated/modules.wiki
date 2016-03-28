@@ -18,7 +18,6 @@ laravel-project/
 	app/
 	|-- Modules/
 		|-- Blog/
-			|-- Config/
 			|-- Console/
 			|-- Database/
 				|-- Migrations/
