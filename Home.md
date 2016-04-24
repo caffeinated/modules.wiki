@@ -42,16 +42,20 @@ Along with the structure, every module has a `module.json` manifest file. This m
 
 ```json
 {
-	"slug": "blog",
 	"name": "Blog",
-	"description": "Only the best blog module in the world!",
+	"slug": "blog",
+	"namespace": "Blog",
 	"version": "1.0",
-	"order": 1
+	"author": "Author Name",
+	"license": "MIT",
+	"description": "Only the best blog module in the world!"
 }
 ```
 
-- **slug** - The slug of the module. This is used for identification purposes as well as the value that will be used to namespace the module with.
 - **name** - A human friendly name of the module. *Not required.*
-- **description** - A description of the module. *Not required.*
+- **slug** - The slug of the module. This is used for identification purposes.
+- **namespace** - The module will be namespaced with this.
 - **version** - The module's version. *Not required.*
-- **order** - The order in which the module will be loaded. *Not required*
+- **author** - The module's author name. *Not required*
+- **license** - The module's license. *Not required*
+- **description** - A description of the module. *Not required.*
