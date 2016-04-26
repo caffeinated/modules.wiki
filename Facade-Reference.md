@@ -10,8 +10,8 @@ The Caffeinated Modules package comes with a handy Facade to make creating and m
 - [`Module::exists($slug)`](#moduleexistsslug)
 - [`Module::count()`](#modulecount)
 - [`Module::getProperties($slug)`](#modulegetmanifestslug)
-- [`Module::getProperty($property, $default)`](#modulegetproperty-default)
-- [`Module::setProperty($property, $value)`](#modulesetproperty-value)
+- [`Module::get($property, $default)`](#modulegetproperty-default)
+- [`Module::set($property, $value)`](#modulesetproperty-value)
 - [`Module::enabled()`](#moduleenabled)
 - [`Module::disabled()`](#moduledisabled)
 - [`Module::isEnabled($slug)`](#moduleisenabledslug)
@@ -125,7 +125,7 @@ Returns the modules defined properties.
 $moduleManifest = Module::getManifest('blog');
 ```
 
-## Module::getProperty($property, $default)
+## Module::get($property, $default)
 Returns the given module manifest property.
 
 ### Parameters
@@ -140,7 +140,7 @@ Returns the given module manifest property.
 $moduleName = Module::get('blog::name', 'Blog');
 ```
 
-## Module::setProperty($property, $value)
+## Module::set($property, $value)
 Set the given module manifest property value.
 
 ### Parameters
