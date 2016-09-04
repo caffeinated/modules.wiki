@@ -8,7 +8,7 @@ Or add it directly in your `composer.json`:
 ```
 "require": {
     # Other packages
-    "caffeinated/modules": "^3.0"
+    "caffeinated/modules": "^4.0"
 }
 ```
 And then run `composer update`. If you are upgrading from version ~2.0 to ^3.0 you will need to run `module:optimize` after update the package.
