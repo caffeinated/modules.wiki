@@ -44,7 +44,6 @@ Along with the structure, every module has a `module.json` manifest file. This m
 {
 	"name": "Blog",
 	"slug": "blog",
-	"namespace": "Blog",
 	"version": "1.0",
 	"author": "Author Name",
 	"license": "MIT",
@@ -54,8 +53,7 @@ Along with the structure, every module has a `module.json` manifest file. This m
 
 - **name** - A human friendly name of the module. *Not required.*
 - **slug** - The slug of the module. This is used for identification purposes.
-- **namespace** - The module will be namespaced with this.
 - **version** - The module's version. *Not required.*
+- **description** - A description of the module. *Not required.*
 - **author** - The module's author name. *Not required*
 - **license** - The module's license. *Not required*
-- **description** - A description of the module. *Not required.*
