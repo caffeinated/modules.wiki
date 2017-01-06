@@ -46,7 +46,8 @@ Along with the structure, every module has a `module.json` manifest file. This m
 	"version": "1.0",
 	"author": "Author Name",
 	"license": "MIT",
-	"description": "Only the best blog module in the world!"
+	"description": "Only the best blog module in the world!",
+        "order": 100
 }
 ```
 
@@ -56,3 +57,4 @@ Along with the structure, every module has a `module.json` manifest file. This m
 - **description** - A description of the module. *Not required.*
 - **author** - The module's author name. *Not required*
 - **license** - The module's license. *Not required*
+- **order** - The order of which modules are loaded. This is optional, but if you have a requirement to load a module later this is the option you are looking for. *Not required*
