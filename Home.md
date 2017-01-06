@@ -47,11 +47,11 @@ Along with the structure, every module has a `module.json` manifest file. This m
 	"author": "Author Name",
 	"license": "MIT",
 	"description": "Only the best blog module in the world!",
-        "order": 100
+    "order": 100
 }
 ```
 
-- **name** - A human friendly name of the module. *Not required.*
+- **name** - A human-friendly name of the module. *Not required.*
 - **slug** - The slug of the module. This is used for identification purposes.
 - **version** - The module's version. *Not required.*
 - **description** - A description of the module. *Not required.*
