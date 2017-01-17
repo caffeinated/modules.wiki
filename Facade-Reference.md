@@ -9,7 +9,7 @@ The Caffeinated Modules package comes with a handy Facade to make creating and m
 - [`Module::sortByDesc($key)`](#modulesortbydesckey)
 - [`Module::exists($slug)`](#moduleexistsslug)
 - [`Module::count()`](#modulecount)
-- [`Module::getProperties($slug)`](#modulegetmanifestslug)
+- [`Module::getProperties($slug)`](#modulegetpropertiesslug)
 - [`Module::get($property, $default)`](#modulegetproperty-default)
 - [`Module::set($property, $value)`](#modulesetproperty-value)
 - [`Module::enabled()`](#moduleenabled)
