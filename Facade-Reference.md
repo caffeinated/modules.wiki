@@ -122,7 +122,7 @@ Returns the modules defined properties.
 
 ### Example
 ```php
-$moduleManifest = Module::getManifest('blog');
+$moduleProperties = Module::getProperties('blog');
 ```
 
 ## Module::get($property, $default)
