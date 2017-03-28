@@ -5,6 +5,7 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 - [`make:module:controller`](#makemodulecontroller-slug-name)
 - [`make:module:migration`](#makemodulemigration-slug-table)
 - [`make:module:request`](#makemodulerequest-slug-name)
+- [`make:module:test`](#makemoduletest-slug-name)
 
 ## Module Specific
 - [`module:disable`](#moduledisable-module)
@@ -64,6 +65,18 @@ Create a new module form request class.
 ### Example
 ```
 php artisan make:module:request blog CreatePostRequest
+```
+
+## make:module:test [SLUG] [NAME]
+Create a new module test class.
+
+### Arguments
+- [SLUG] - Module slug
+- [NAME] - The name of the test class
+
+### Example
+```
+php artisan make:module:test blog CommentsTest
 ```
 
 ## module:disable [MODULE]
