@@ -79,6 +79,18 @@ Create a new module test class.
 php artisan make:module:test blog CommentsTest
 ```
 
+### Run tests
+To make the phpunit command run tests inside modules, it is needed to update /phpunit.xml:
+```xml
+<testsuites>
+        <testsuite name="Application Test Suite">
+            <directory suffix="Test.php">./tests</directory>
+            <directory suffix="Test.php">./app/Modules</directory>
+        </testsuite>
+</testsuites>
+```
+
+
 ## module:disable [MODULE]
 Disable a module. Disabling a module ensures it is not loaded during the boot process of your application.
 
