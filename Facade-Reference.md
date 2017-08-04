@@ -111,7 +111,7 @@ Returns a count of all modules.
 $moduleCount = Module::count();
 ```
 
-## Module::getProperties($slug)
+## Module::getManifest($slug)
 Returns the modules defined properties.
 
 ### Parameters
@@ -122,7 +122,7 @@ Returns the modules defined properties.
 
 ### Example
 ```php
-$moduleProperties = Module::getProperties('blog');
+$moduleProperties = Module::getManifest('blog');
 ```
 
 ## Module::get($property, $default)
