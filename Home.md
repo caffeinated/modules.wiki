@@ -47,7 +47,7 @@ Along with the structure, every module has a `module.json` manifest file. This m
 	"author": "Author Name",
 	"license": "MIT",
 	"description": "Only the best blog module in the world!",
-    "order": 100
+	"order": 100
 }
 ```
 
