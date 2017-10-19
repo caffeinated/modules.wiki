@@ -3,6 +3,7 @@ The Caffeinated Modules package comes with a handful of Artisan commands to make
 ## Generators
 - [`make:module`](#makemodule-slug)
 - [`make:module:controller`](#makemodulecontroller-slug-name)
+- [`make:module:model`](#makemodulemodel-slug-name)
 - [`make:module:migration`](#makemodulemigration-slug-table)
 - [`make:module:request`](#makemodulerequest-slug-name)
 - [`make:module:test`](#makemoduletest-slug-name)
@@ -41,6 +42,18 @@ Create a new module controller class.
 ### Example
 ```
 php artisan make:module:controller blog PostController
+```
+
+## make:module:model [SLUG] [NAME]
+Create a new module model class.
+
+### Arguments
+- [SLUG] - Module slug
+- [NAME] - The name of the class
+
+### Example
+```
+php artisan make:module:model blog Post
 ```
 
 ## make:module:migration [SLUG] [TABLE]
