@@ -36,9 +36,11 @@
 
 ###### Generators
 - [`make:module`](Artisan-Commands#makemodule-slug)
+- [`make:module:model`](Artisan-Commands#makemodulemodel-slug-name)
 - [`make:module:controller`](Artisan-Commands#makemodulecontroller-slug-name)
 - [`make:module:migration`](Artisan-Commands#makemodulemigration-slug-table)
 - [`make:module:request`](Artisan-Commands#makemodulerequest-slug-name)
+- [`make:module:test`](Artisan-Commands#makemoduletest-slug-name)
 
 ###### Module Specific
 - [`module:disable`](Artisan-Commands#moduledisable-module)
